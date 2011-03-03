@@ -1,6 +1,6 @@
 Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 
-* Fix assert caused by --threads > 1  (but auto works)
+* Fix assert caused by --threads > 1
 * RDO for --subme >5
 * B frames
 * Interlacing
@@ -11,3 +11,5 @@ Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 * enforce separate mpeg2 sane defaults?  1 sec gop and 2 B frames?
 * ratecontrol: is the large bitrate jump between --crf 0 and 1 expected?
 * set aspect ratio codes automatically
+* crf 0 shouldn't force all intra
+* pulldown
