@@ -1,6 +1,5 @@
 Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 
-* Fix assert caused by --threads > 1
 * RDO for --subme >5
 * Open GOP
 * Interlacing
