@@ -1,7 +1,7 @@
 Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 
-* RDO for --subme >5
-* Fix artefacts in P/B frames
+* RDO fix crashes
+* Fix artefacts in P/B frames from broken motion vectors
 * Interlacing
 * CQM input
 * Use lookahead for variable f_code size in inter
