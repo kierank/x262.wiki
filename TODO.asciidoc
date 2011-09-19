@@ -9,3 +9,6 @@ Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 * Denoise DCT coefficients
 * enforce separate mpeg2 sane defaults?  1 second GOP and 2 B frames?
 * set aspect ratio codes automatically
+* MV costs assume qpel
+* B_skip is broken
+
