@@ -1,11 +1,9 @@
 Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 
 * RDO fix crashes
-* Fix artefacts in P/B frames from broken motion vectors
 * Interlacing
 * CQM input
 * Use lookahead for variable f_code size in inter
-* Investigate why --dump-yuv output doesn't match ffmpeg (intra and inter)
 * Denoise DCT coefficients
 * enforce separate mpeg2 sane defaults?  1 second GOP and 2 B frames?
 * set aspect ratio codes automatically
