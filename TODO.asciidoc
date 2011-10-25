@@ -4,7 +4,6 @@ Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 * subme = 1 is broken (decoder desync?)
 * fix segfault in mc_copy()  Samples available.
 * Interlacing
-* 4:2:2
 * implement slice-max-mbs
 * CQM input
 * Use lookahead for variable f_code size in inter
@@ -12,4 +11,4 @@ Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 * enforce separate mpeg2 sane defaults?  1 second GOP and 2 B frames?
 * MV costs assume qpel
 * improve B_SKIP detection (currently only used when the zero MV has no residual)
-
+* write our own DCT (AVX?)
