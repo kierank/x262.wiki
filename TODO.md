@@ -14,15 +14,15 @@ Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 
 
 ### ASM Tasks #
-* fix level_run failures in checkasm  
-* port ff_fdct_sse2 from libav to YASM  
-* port ff_idct_xvid_sse2 from libav to YASM  
-* quant_8x8_mpeg2  
-* dequant_mpeg2_intra  
-* dequant_mpeg2_inter  
-* mc_luma_mpeg2  
+* sub8x8_dct_mpeg2
+* add8x8_idct_mpeg2
+* x264_coeff_level_run64 (and fix level_run failures in checkasm)
+* hpel_filter_mpeg2
+* dequant_mpeg2_inter
 * mc_chroma_mpeg2  
 * get_ref_mpeg2  
-* hpel_filter_mpeg2   
+* dequant_mpeg2_intra  
+* mc_luma_mpeg2  
 * zigzag_scan_8x8_field_mpeg2  
-* x264_coeff_level_run64  
+
+ASM functions are sorted with the most expensive first.
