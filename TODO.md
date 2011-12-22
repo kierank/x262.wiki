@@ -1,12 +1,12 @@
 Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 
-* subme = 1 is broken (regression)
-* fix segfault in mc_copy()  Samples available.
-* Interlacing
-* implement slice-max-mbs
-* CQM input
-* Use lookahead for variable f_code size in inter
-* Denoise DCT coefficients
+* subme 1 is broken (regression)
+* 4:2:2 is broken for subme > 5
+* fix segfault in mc_copy()  (samples available)
+* interlacing
+* slice-max-mbs
+* use lookahead for variable f_code size in inter
+* denoise DCT coefficients
 * enforce separate mpeg2 sane defaults?  1 second GOP and 2 B frames?
 * automatically add --mpeg2 if the binary is named "x262"
 * MV costs assume qpel
