@@ -16,7 +16,8 @@ Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 ### ASM Tasks #
 * sub8x8_dct_mpeg2
 * add8x8_idct_mpeg2
-* x264_coeff_level_run64 (and fix level_run failures in checkasm)
+* x264_coeff_level_run64
+* x264_coeff_level_run63
 * hpel_filter_mpeg2
 * dequant_mpeg2_inter
 * mc_chroma_mpeg2  
