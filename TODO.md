@@ -8,7 +8,7 @@ Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 * use lookahead for variable f_code size in inter
 * denoise DCT coefficients
 * enforce separate mpeg2 sane defaults?  1 second GOP and 2 B frames?
-* automatically add --mpeg2 if the binary is named "x262"
+* have the build system create an "x262(.exe)" binary (copy or soft/hard link TBD)
 * MV costs assume qpel
 * improve B_SKIP detection (currently only used when the zero MV has no residual)
 
