@@ -2,7 +2,6 @@ Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 
 * subme 1 is broken (regression)
 * 4:2:2 is broken for subme > 5
-* fix segfault in mc_copy()  (samples available)
 * interlacing (bounty available $$$)
 * slice-max-mbs
 * use lookahead for variable f_code size in inter
