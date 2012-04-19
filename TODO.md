@@ -10,11 +10,11 @@ Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 * merge mc_luma and mc_chroma?
 * MV costs assume qpel
 * improve B_SKIP detection (currently only used when the zero MV has no residual)
-
+* trellis
 
 ### ASM Tasks #
-* sub8x8_dct_mpeg2
-* add8x8_idct_mpeg2
+* sub8x8_dct_mpeg2 (port the inline version from lavc to YASM)
+* add8x8_idct_mpeg2 (port the inline version from lavc to YASM)
 * x264_coeff_level_run64
 * hpel_filter_mpeg2
 * dequant_mpeg2_inter
