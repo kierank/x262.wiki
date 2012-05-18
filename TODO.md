@@ -1,7 +1,6 @@
 Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 
-* 4:2:2 is broken for subme > 5
-* interlacing (bounty available $$$)
+* interlacing (in progress)
 * slice-max-mbs
 * use lookahead for variable f_code size in inter
 * denoise DCT coefficients
