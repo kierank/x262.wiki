@@ -1,6 +1,7 @@
 Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 
-* interlacing (in progress)
+* fix desync with interlaced chroma
+* interlaced 4:2:2
 * slice-max-mbs
 * use lookahead for variable f_code size in inter
 * denoise DCT coefficients
