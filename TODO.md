@@ -25,3 +25,12 @@ Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 * zigzag_scan_8x8_field_mpeg2  
 
 ASM functions are sorted with the most expensive first.
+
+### Valgrind Cleanup #
+Run valgrind on x262 in MPEG2 mode and clean up any errors you get.
+Example valgrind command:
+`valgrind --tool=memcheck --leak-check=no --show-reachable=yes --num-callers=20 --track-fds=no --track-origins=yes --dsymutil=yes  -v  ./x264  --me dia --subme 3 --bframes 1 --bitrate 3500 --vbv-maxrate 3500 --vbv-bufsize 1835  -o /tmp/out.h262 --frames 15 --threads 1 --mpeg2 ~/Vol2/media/football_720x480p.yuv &> /tmp/test.out`
+* Subme=1/2, 2 errors both caused by the same thing:
+ * in analyse.c, line 4442, a->l1.me16x16.mv[1] is initialized, can be fixed by adding !MPEG2 to the conditional at 4439 but is this correct?
+  * ` if( !MPEG2 && h->mb.i_type != P_L0 )`
+* Subme=3, currently 150 errors
