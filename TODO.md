@@ -15,12 +15,11 @@ Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 * sub8x8_dct_mpeg2 (port the inline version from lavc to YASM)
 * add8x8_idct_mpeg2 (port the inline version from lavc to YASM)
 * x264_coeff_level_run64
-* hpel_filter_mpeg2
+* get_ref_mpeg2  
+* mc_luma_mpeg2 
 * dequant_mpeg2_inter
 * mc_chroma_mpeg2  
-* get_ref_mpeg2  
 * dequant_mpeg2_intra  
-* mc_luma_mpeg2  
 * zigzag_scan_8x8_field_mpeg2  
 
 ASM functions are sorted with the most expensive first.
