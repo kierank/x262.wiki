@@ -6,7 +6,6 @@ Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 * use lookahead for variable f_code size in inter
 * denoise DCT coefficients
 * enforce separate mpeg2 sane defaults?  1 second GOP and 2 B frames?
-* merge hpel_mpeg2 with get_ref/mc_luma
 * merge mc_luma and mc_chroma?
 * MV costs assume qpel
 * improve B_SKIP detection (currently only used when the zero MV has no residual)
