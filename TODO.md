@@ -9,7 +9,7 @@ Very rough TODO list.  Ask on IRC for more details.  #x264dev on freenode
 * MV costs assume qpel
 * improve B_SKIP detection (currently only used when the zero MV has no residual)
 * trellis
-* move frame/field decision to lookahead and set alternate_scan and frame_pred_frame accordingly.
+* move frame/field decision to lookahead and set alternate_scan and frame_pred_frame_dct accordingly.
 
 ### ASM Tasks #
 * sub8x8_dct_mpeg2 (port the inline version from lavc to YASM)
